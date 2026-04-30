@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[27570,["/_next/static/chunks/0dt260p.ssito.js","/_next/static/chunks/05g69s~_8kq77.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/163rp7_-007gg.js","/_next/static/chunks/0a3_h86jyz_a_.js"],"default"]
+3:I[97367,["/_next/static/chunks/0dt260p.ssito.js","/_next/static/chunks/05g69s~_8kq77.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/163rp7_-007gg.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"mt-15 py-15","children":[["$","h2",null,{"className":"sm:text-5xl text-3xl font-bold","children":"Friendship Analytics"}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0a3_h86jyz_a_.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"vpUM1D-O0TVvPkHrDi7S9"}
+5:null

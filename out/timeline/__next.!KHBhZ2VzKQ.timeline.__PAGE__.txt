@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[62211,["/_next/static/chunks/0dt260p.ssito.js","/_next/static/chunks/05g69s~_8kq77.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/163rp7_-007gg.js","/_next/static/chunks/0ghg1noqyyiq4.js","/_next/static/chunks/0yv8my-ubz5t4.js"],"default"]
+3:I[79745,["/_next/static/chunks/0dt260p.ssito.js","/_next/static/chunks/05g69s~_8kq77.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/163rp7_-007gg.js","/_next/static/chunks/0ghg1noqyyiq4.js","/_next/static/chunks/0yv8my-ubz5t4.js"],"default"]
+4:I[97367,["/_next/static/chunks/0dt260p.ssito.js","/_next/static/chunks/05g69s~_8kq77.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/163rp7_-007gg.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"md:max-w-[1000px] mx-auto sm:mt-15 mt-10 py-15 min-h-screen flex flex-col gap-5","children":[["$","h2",null,{"className":"sm:text-5xl text-3xl font-bold","children":"Timeline"}],["$","$L2",null,{}],["$","div",null,{"className":"w-full flex flex-col gap-2","children":["$","$L3",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0ghg1noqyyiq4.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0yv8my-ubz5t4.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"vpUM1D-O0TVvPkHrDi7S9"}
+6:null
